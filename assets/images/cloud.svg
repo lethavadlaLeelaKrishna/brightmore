@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0f172a"/>
+  <path d="M380 320c0-80 65-145 145-145 35 0 67 13 93 34 23-29 57-46 95-46 78 0 141 64 141 143 0 2 0 5 0 7h24c58 0 105 47 105 105s-47 105-105 105H440c-72 0-130-58-130-130 0-19 4-37 12-54z" fill="#60a5fa"/>
+  <text x="280" y="120" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="36">Cloud Computing</text>
+</svg>

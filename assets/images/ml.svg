@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#111827"/>
+  <circle cx="300" cy="350" r="110" fill="#4338ca"/>
+  <circle cx="600" cy="250" r="95" fill="#38bdf8"/>
+  <circle cx="900" cy="350" r="110" fill="#22c55e"/>
+  <path d="M400 350h100" stroke="#f8fafc" stroke-width="10"/>
+  <path d="M700 300l120 50" stroke="#f8fafc" stroke-width="10"/>
+  <text x="300" y="120" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="36">Machine Learning</text>
+</svg>

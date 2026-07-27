@@ -1,0 +1,6 @@
+[
+  {"title": "Web Development", "description": "Frontend, backend, and full stack excellence.", "count": 92, "icon": "💻"},
+  {"title": "Python Development", "description": "Rapid development and automation skills.", "count": 67, "icon": "🐍"},
+  {"title": "Data Science", "description": "Data analysis, visualization, and storytelling.", "count": 54, "icon": "📊"},
+  {"title": "Artificial Intelligence", "description": "Explore the future of AI systems.", "count": 41, "icon": "🤖"}
+]

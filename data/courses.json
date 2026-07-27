@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Full Stack Web Development",
+    "category": "Web Development",
+    "instructor": "John Smith",
+    "level": "Intermediate",
+    "duration": "42 Hours",
+    "rating": 4.8,
+    "students": 12500,
+    "price": 99,
+    "discount": 20,
+    "description": "Build modern web apps with React, Node.js, and databases.",
+    "technologies": ["React", "Node.js", "MongoDB"],
+    "image": "assets/images/fullstack.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Python for Data Science",
+    "category": "Data Science",
+    "instructor": "Mina Patel",
+    "level": "Beginner",
+    "duration": "28 Hours",
+    "rating": 4.9,
+    "students": 9800,
+    "price": 79,
+    "discount": 15,
+    "description": "Master Python, pandas, and visualization for data analysis.",
+    "technologies": ["Python", "Pandas", "Matplotlib"],
+    "image": "assets/images/python.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Machine Learning Foundations",
+    "category": "Artificial Intelligence",
+    "instructor": "Ava Chen",
+    "level": "Advanced",
+    "duration": "55 Hours",
+    "rating": 4.7,
+    "students": 7400,
+    "price": 129,
+    "discount": 10,
+    "description": "Learn the mathematics and algorithms behind modern ML systems.",
+    "technologies": ["Python", "Scikit-learn", "TensorFlow"],
+    "image": "assets/images/ml.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Cloud Computing Essentials",
+    "category": "Cloud Computing",
+    "instructor": "Daniel Brooks",
+    "level": "Intermediate",
+    "duration": "36 Hours",
+    "rating": 4.6,
+    "students": 6100,
+    "price": 89,
+    "discount": 25,
+    "description": "Deploy and scale applications with modern cloud platforms.",
+    "technologies": ["AWS", "Docker", "Kubernetes"],
+    "image": "assets/images/cloud.jpg"
+  }
+]

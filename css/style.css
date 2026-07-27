@@ -1,0 +1,262 @@
+:root {
+  color-scheme: light;
+  --brand: #4361ee;
+  --brand-2: #7c4dff;
+  --text: #0f172a;
+  --muted: #475569;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --border: rgba(15, 23, 42, 0.08);
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f7f9fc;
+  color: #000000;
+  overflow-x: hidden;
+}
+
+.navbar {
+  transition: all 0.3s ease;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.95);
+  color: black;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+}
+
+.navbar.fixed-top {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1030;
+}
+
+.navbar::before,
+.glass-card::before,
+.course-card::before,
+.page-footer::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(120deg, rgba(67, 97, 238, 0.28), rgba(124, 77, 255, 0.18), rgba(0, 255, 170, 0.2), rgba(67, 97, 238, 0.28));
+  background-size: 220% 220%;
+  animation: movingGlow 9s linear infinite;
+  opacity: 0.3;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.navbar > *,
+.glass-card > *,
+.course-card > *,
+.page-footer > * {
+  position: relative;
+  z-index: 1;
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.1);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .btn-outline-dark,
+.navbar .btn-brand,
+.navbar .navbar-toggler-icon {
+  color: #000000 !important;
+}
+
+.navbar .nav-link:hover {
+  color: #4361ee !important;
+}
+
+.btn-brand {
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+  color: white;
+  border: none;
+}
+
+.btn-brand:hover {
+  color: white;
+  filter: brightness(1.08);
+}
+
+.glass-card,
+.course-card,
+.page-footer {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  border: 1px solid var(--border);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  position: relative;
+  overflow: hidden;
+  animation: surfaceFloat 6s ease-in-out infinite;
+  color: #000000;
+}
+
+.glass-card p,
+.glass-card h1,
+.glass-card h2,
+.glass-card h3,
+.glass-card h4,
+.glass-card h5,
+.glass-card h6,
+.course-card p,
+.course-card h1,
+.course-card h2,
+.course-card h3,
+.course-card h4,
+.course-card h5,
+.course-card h6,
+.page-footer p,
+.page-footer h1,
+.page-footer h2,
+.page-footer h3,
+.page-footer h4,
+.page-footer h5,
+.page-footer h6 {
+  color: #000000 !important;
+}
+
+.hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #ffffff 0%, #f4f8ff 55%, #eef4ff 100%);
+  color: var(--text);
+  overflow: hidden;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+}
+
+.hero-section h1,
+.hero-section p,
+.hero-section .badge,
+.hero-section .text-white-50,
+.hero-section .text-white {
+  color: #000000 !important;
+}
+
+.bg-ambient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background-image: radial-gradient(circle at 20% 20%, rgba(67, 97, 238, 0.12), transparent 18%),
+                    radial-gradient(circle at 80% 30%, rgba(124, 77, 255, 0.12), transparent 20%),
+                    radial-gradient(circle at 50% 80%, rgba(0, 255, 170, 0.1), transparent 16%);
+}
+
+.page-header {
+  background: linear-gradient(135deg, rgba(67, 97, 238, 0.08), rgba(124, 77, 255, 0.08));
+  color: #000000;
+}
+
+.course-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(15, 23, 42, 0.12);
+}
+
+.course-card .badge {
+  border: 1px solid rgba(67, 97, 238, 0.16);
+  background: rgba(67, 97, 238, 0.08) !important;
+}
+
+.course-card .btn-brand {
+  padding: 0.45rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.course-image {
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover .course-image {
+  transform: scale(1.05);
+}
+
+.toast {
+  min-width: 260px;
+}
+
+.counter {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.hero-progress-track {
+  height: 8px;
+}
+
+.hero-progress-bar {
+  width: 72%;
+}
+
+.learning-progress-track {
+  height: 10px;
+}
+
+.learning-progress-bar {
+  width: 0%;
+}
+
+.learning-progress-bar[style*="--progress"] {
+  width: var(--progress);
+}
+
+.animated-carousel {
+  animation: drift 8s ease-in-out infinite;
+}
+
+.page-footer {
+  margin-top: 3rem;
+  padding: 2rem;
+  border-radius: 1.5rem;
+}
+
+.footer-link {
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #4361ee;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, rgba(67, 97, 238, 0.1), rgba(124, 77, 255, 0.12));
+  color: #000000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(67, 97, 238, 0.16);
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  margin-bottom: 0.45rem;
+}

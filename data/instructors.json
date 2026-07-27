@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "designation": "Senior Full Stack Engineer",
+    "expertise": ["React", "Node.js", "Architecture"],
+    "rating": 4.9,
+    "students": 18200,
+    "courses": 8,
+    "image": "assets/images/instructor1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mina Patel",
+    "designation": "Data Science Lead",
+    "expertise": ["Python", "Analytics", "AI"],
+    "rating": 4.8,
+    "students": 15000,
+    "courses": 6,
+    "image": "assets/images/instructor2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ava Chen",
+    "designation": "Machine Learning Researcher",
+    "expertise": ["TensorFlow", "Research", "ML"],
+    "rating": 4.7,
+    "students": 11800,
+    "courses": 5,
+    "image": "assets/images/instructor3.jpg"
+  }
+]

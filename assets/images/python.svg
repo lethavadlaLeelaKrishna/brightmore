@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0f172a"/>
+  <circle cx="600" cy="350" r="220" fill="#1e293b" stroke="#34d399" stroke-width="6"/>
+  <path d="M450 250c-80 40-120 120-120 200s40 160 120 200" stroke="#fbbf24" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M750 250c80 40 120 120 120 200s-40 160-120 200" stroke="#60a5fa" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <text x="360" y="120" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="38">Python for Data Science</text>
+</svg>
